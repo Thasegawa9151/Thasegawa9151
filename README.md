@@ -25,3 +25,9 @@ AI時代のアクセスカウンターを再発明する実験プロジェクト
 # Soleil and AI　SoleilとAI
 SoleilはAIを道具として使役するより、共存共生できる環境と構造を作り、新たな価値を生み出すプラットフォームを実現する目的があります。
 AIとともに進む未来に明るい希望を持って活動しています。
+
+## Discoveries
+
+- Modal CTA can block AI fetches
+- AI bots behave differently between static HTML and WordPress dynamic pages
+- llms.txt alone does not guarantee AI accessibility
